@@ -1,85 +1,64 @@
-# Hi, I'm Sehar Sarwar 👋
+<!-- PROFILE BANNER -->
+<div align="center">
 
-### 💻 Computer Science Undergraduate | BSCS Student
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:06B6A4&height=200&section=header&text=SEHAR%20SARWAR&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Undergraduate&descAlignY=60&descSize=18" width="100%"/>
 
-Welcome to my GitHub profile!
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4776E6&center=true&vCenter=true&width=600&lines=BSCS+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG"/>
 
-I'm a Computer Science student at the **University of Sahiwal**, passionate about programming, software development, and exploring new technologies.
-
-### 🚀 About Me
-
-- 🎓 BSCS Student at University of Sahiwal
-- 💻 Interested in Software Development
-- 🌱 Currently improving my programming skills
-- 🤖 Interested in Artificial Intelligence
-- 🎯 Looking for internship and learning opportunities
-
-### 🛠️ Languages & Technologies
-
-- C++
-- Java
-- Python
-- HTML
-- CSS
-- SQL
-
-### 📂 Projects
-
-Coming Soon! Stay tuned for my academic and personal projects.
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sehar-sarwar&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sehar-sarwar&layout=compact&theme=tokyonight)
-
-### 🤝 Connect With Me
-
-- GitHub: https://github.com/sehar-sarwar
-- LinkedIn: Add your LinkedIn profile URL here
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!# Hi, I'm Sehar Sarwar 👋
+## 👩‍💻 About Me
 
-### 💻 Computer Science Undergraduate | BSCS Student
-
-Welcome to my GitHub profile!
-
-I'm a Computer Science student at the **University of Sahiwal**, passionate about programming, software development, and exploring new technologies.
-
-### 🚀 About Me
-
-- 🎓 BSCS Student at University of Sahiwal
+- 🎓 8th Semester BSCS Student at **University of Sahiwal**
 - 💻 Interested in Software Development
-- 🌱 Currently improving my programming skills
-- 🤖 Interested in Artificial Intelligence
-- 🎯 Looking for internship and learning opportunities
+- 🤖 Exploring Artificial Intelligence
+- 🌱 Continuously learning new technologies
+- 🎯 Looking for internship and career opportunities
 
-### 🛠️ Languages & Technologies
+## 🛠️ Languages & Technologies
 
-- C++
-- Java
-- Python
-- HTML
-- CSS
-- SQL
+<div align="center">
 
-### 📂 Projects
+<img src="https://skillicons.dev/icons?i=cpp,java,python,html,css,mysql,js&theme=dark" />
 
-Coming Soon! Stay tuned for my academic and personal projects.
+</div>
 
-### 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sehar-sarwar&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sehar-sarwar&layout=compact&theme=tokyonight)
+<img src="https://github-readme-stats.vercel.app/api?username=sehar-sarwar&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
 
-### 🤝 Connect With Me
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sehar-sarwar&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
-- GitHub: https://github.com/sehar-sarwar
-- LinkedIn: Add your LinkedIn profile URL here
+<img src="https://streak-stats.demolab.com?user=sehar-sarwar&theme=tokyonight&hide_border=true" width="65%"/>
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sehar-sarwar-65a714376/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/sehar-sarwar">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+⭐ *Keep Learning. Keep Building. Keep Growing.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:06B6A4&height=100&section=footer"/>
+
+</div>
